@@ -1,0 +1,40 @@
+# Local PRD & internal docs
+PRD.md
+
+# Editor / tool-generated folders
+.agents/
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+__pypackages__/
+.pdm-python
+.pdm-build/
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Logs & temp
+*.log
+*.tmp

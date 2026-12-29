@@ -1,0 +1,232 @@
+{
+  "dataset": {
+    "source": "Kaggle — rohanrao/air-quality-data-in-india (city_day.csv)",
+    "total_valid_rows": 24850,
+    "train_rows": 19880,
+    "test_rows": 4970,
+    "features": [
+      "PM2.5",
+      "PM10",
+      "NO",
+      "NO2",
+      "NOx",
+      "NH3",
+      "CO",
+      "SO2",
+      "O3",
+      "Benzene",
+      "Toluene",
+      "Xylene"
+    ],
+    "dropped_columns": [
+      "AQI",
+      "City",
+      "Date"
+    ],
+    "classes": [
+      "Good",
+      "Satisfactory",
+      "Moderate",
+      "Poor",
+      "Very Poor",
+      "Severe"
+    ],
+    "class_counts": {
+      "Good": 1341,
+      "Satisfactory": 8224,
+      "Moderate": 8829,
+      "Poor": 2781,
+      "Very Poor": 2337,
+      "Severe": 1338
+    },
+    "missing_counts_before_imputation": {
+      "PM2.5": 678,
+      "PM10": 7086,
+      "NO": 387,
+      "NO2": 391,
+      "NOx": 1857,
+      "NH3": 6536,
+      "CO": 445,
+      "SO2": 605,
+      "O3": 807,
+      "Benzene": 3535,
+      "Toluene": 5826,
+      "Xylene": 15372
+    },
+    "missing_pct_before_imputation": {
+      "PM2.5": 2.73,
+      "PM10": 28.52,
+      "NO": 1.56,
+      "NO2": 1.57,
+      "NOx": 7.47,
+      "NH3": 26.3,
+      "CO": 1.79,
+      "SO2": 2.43,
+      "O3": 3.25,
+      "Benzene": 14.23,
+      "Toluene": 23.44,
+      "Xylene": 61.86
+    },
+    "train_medians": {
+      "PM2.5": 48.72,
+      "PM10": 96.27,
+      "NO": 9.91,
+      "NO2": 22.13,
+      "NOx": 23.69,
+      "NH3": 16.32,
+      "CO": 0.93,
+      "SO2": 9.21,
+      "O3": 31.21,
+      "Benzene": 1.29,
+      "Toluene": 3.59,
+      "Xylene": 1.45
+    }
+  },
+  "models": {
+    "mlp": {
+      "accuracy": 0.7956,
+      "macro_f1": 0.7624,
+      "weighted_f1": 0.7944,
+      "macro_precision": 0.7892,
+      "weighted_precision": 0.7968,
+      "macro_recall": 0.7443,
+      "weighted_recall": 0.7956,
+      "classification_report": {
+        "Good": {
+          "precision": 0.8095238095238095,
+          "recall": 0.5708955223880597,
+          "f1-score": 0.6695842450765864,
+          "support": 268.0
+        },
+        "Satisfactory": {
+          "precision": 0.7989864864864865,
+          "recall": 0.8626139817629179,
+          "f1-score": 0.8295819935691319,
+          "support": 1645.0
+        },
+        "Moderate": {
+          "precision": 0.8268448576409064,
+          "recall": 0.8057757644394111,
+          "f1-score": 0.8161743619156868,
+          "support": 1766.0
+        },
+        "Poor": {
+          "precision": 0.6982758620689655,
+          "recall": 0.7284172661870504,
+          "f1-score": 0.7130281690140845,
+          "support": 556.0
+        },
+        "Very Poor": {
+          "precision": 0.7600849256900213,
+          "recall": 0.7665952890792291,
+          "f1-score": 0.7633262260127932,
+          "support": 467.0
+        },
+        "Severe": {
+          "precision": 0.8412017167381974,
+          "recall": 0.7313432835820896,
+          "f1-score": 0.782435129740519,
+          "support": 268.0
+        },
+        "accuracy": 0.7955734406438632,
+        "macro avg": {
+          "precision": 0.7891529430247312,
+          "recall": 0.7442735179064597,
+          "f1-score": 0.7623550208881337,
+          "support": 4970.0
+        },
+        "weighted avg": {
+          "precision": 0.7968081025170852,
+          "recall": 0.7955734406438632,
+          "f1-score": 0.7943832001076688,
+          "support": 4970.0
+        }
+      },
+      "epochs_trained": 60,
+      "best_val_accuracy": 0.7891,
+      "best_val_loss": 0.5077
+    },
+    "xgboost": {
+      "accuracy": 0.8091,
+      "macro_f1": 0.7868,
+      "weighted_f1": 0.8085,
+      "macro_precision": 0.803,
+      "weighted_precision": 0.8091,
+      "macro_recall": 0.7733,
+      "weighted_recall": 0.8091,
+      "classification_report": {
+        "Good": {
+          "precision": 0.8161434977578476,
+          "recall": 0.6791044776119403,
+          "f1-score": 0.7413441955193483,
+          "support": 268.0
+        },
+        "Satisfactory": {
+          "precision": 0.8237347294938918,
+          "recall": 0.8607902735562311,
+          "f1-score": 0.8418549346016647,
+          "support": 1645.0
+        },
+        "Moderate": {
+          "precision": 0.8257918552036199,
+          "recall": 0.8267270668176671,
+          "f1-score": 0.8262591963780419,
+          "support": 1766.0
+        },
+        "Poor": {
+          "precision": 0.7007168458781362,
+          "recall": 0.7032374100719424,
+          "f1-score": 0.7019748653500898,
+          "support": 556.0
+        },
+        "Very Poor": {
+          "precision": 0.7871396895787139,
+          "recall": 0.7601713062098501,
+          "f1-score": 0.7734204793028322,
+          "support": 467.0
+        },
+        "Severe": {
+          "precision": 0.8645418326693227,
+          "recall": 0.8097014925373134,
+          "f1-score": 0.8362235067437379,
+          "support": 268.0
+        },
+        "accuracy": 0.8090543259557345,
+        "macro avg": {
+          "precision": 0.8030114084302554,
+          "recall": 0.7732886711341574,
+          "f1-score": 0.7868461963159525,
+          "support": 4970.0
+        },
+        "weighted avg": {
+          "precision": 0.8090560394774707,
+          "recall": 0.8090543259557345,
+          "f1-score": 0.808510793038016,
+          "support": 4970.0
+        }
+      }
+    }
+  },
+  "feature_importance_xgb": {
+    "PM2.5": 0.2989619970321655,
+    "PM10": 0.25107699632644653,
+    "CO": 0.1403290033340454,
+    "O3": 0.04706000164151192,
+    "NOx": 0.039455998688936234,
+    "NO": 0.03563399985432625,
+    "Toluene": 0.03388899937272072,
+    "Xylene": 0.03299599885940552,
+    "NH3": 0.03299500048160553,
+    "SO2": 0.032861001789569855,
+    "NO2": 0.027715999633073807,
+    "Benzene": 0.027024999260902405
+  },
+  "best_model": "XGBoost",
+  "versions": {
+    "tensorflow": "2.22.1",
+    "xgboost": "3.5.0",
+    "scikit_learn": "1.10.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  }
+}
